@@ -1,0 +1,72 @@
+#pragma once
+
+#define PRISM_GLSL_SHADER 0x11000000
+#define PRISM_HLSL_SHADER 0x11000001
+
+// Типы данных
+#define INT 0x00000001
+#define FLOAT 0x00000002
+#define BYTE 0x00000003
+#define LONG 0x00000004
+#define DOUBLE 0x00000005
+
+#define VECTOR_2 0x00000010
+#define VECTOR_3 0x00000011
+#define VECTOR_4 0x00000012
+
+#define MATRIX2X2 0x00000020
+#define MATRIX3X3 0x00000021
+#define MATRIX4X4 0x00000022
+
+// Форматы текстур
+#define R 0x00000100
+#define RG 0x00000101
+#define RGB 0x00000102
+#define RGBA 0x00000103
+
+#define R8_BYTE 0x00000104
+#define R16_BYTE 0x00000105
+#define RG8_BYTE 0x00000106
+#define RG16_BYTE 0x00000107
+#define RGB8_BYTE 0x00000108
+#define RGB16_BYTE 0x00000109
+#define RGBA8_BYTE 0x0000010A
+#define RGBA16_BYTE 0x0000010B
+
+#define R8_NORMALIZED 0x0000010C
+#define RG8_NORMALIZED 0x0000010D
+#define RGB8_NORMALIZED 0x0000010E
+#define RGBA8_NORMALIZED 0x0000010F
+
+// Типы юниформов (дескрипторов)
+#define UNIFORM_BUFFER 0x00000200
+#define STORAGE_BUFFER 0x00000201
+#define SAMPLER_2D     0x00000202
+
+// Настройки фильтрации текстур
+#define FILTER_NEAREST 0x00000300
+#define FILTER_LINEAR  0x00000301
+
+// Режимы повторения текстур (Wrapping)
+#define WRAP_REPEAT          0x00000302
+#define WRAP_MIRRORED_REPEAT 0x00000303
+#define WRAP_CLAMP_TO_EDGE   0x00000304
+#define WRAP_CLAMP_TO_BORDER 0x00000305
+
+// Цвет границы при WRAP_CLAMP_TO_BORDER
+#define BORDER_TRANSPARENT_BLACK 0x00000310
+#define BORDER_OPAQUE_BLACK      0x00000311
+#define BORDER_OPAQUE_WHITE      0x00000312
+
+// Стадии шейдеров (битовые флаги, можно комбинировать через |)
+#define STAGE_VERTEX   0x00000001
+#define STAGE_FRAGMENT 0x00000002
+#define STAGE_ALL      0x00000003
+
+// Типы объектов движка
+#define OBJECT 0x20000000
+#define MESH 0x20000001
+#define RENDER_OBJECT 0x20000002
+#define TRANSFORM 0x20000003
+#define GAME_OBJECT 0x20000004
+#define TEXTURE 0x20000005

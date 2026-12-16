@@ -1,0 +1,35 @@
+# Папки сборки CMake и артефакты компиляции
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# Скомпилированные бинарные файлы (кроме нужных в lib/, если они там есть)
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.pch
+
+# Локальные настройки IDE и редакторов
+.vscode/
+.vs/
+.idea/
+*.sln
+*.vcxproj*
+*.user
+*.suo
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
